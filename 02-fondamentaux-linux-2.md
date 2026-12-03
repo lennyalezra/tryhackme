@@ -1,4 +1,4 @@
-# 🐧 Linux Fundamentals Part 2 — Fiche Mémo
+#  Linux Fundamentals Part 2 — Fiche Mémo
 
 Synthèse pratique des commandes, arguments, répertoires système et permissions vus dans la room **Linux Fundamentals Part 2** sur TryHackMe.
 
