@@ -1,4 +1,4 @@
-# 🐧 Les Fondamentaux de Linux (Partie 1)
+# Les Fondamentaux de Linux (Partie 1)
 
 | Détail | Information |
 | :--- | :--- |
